@@ -8,8 +8,13 @@ public class Main{
 		int t = scn.nextInt();
 
 		while(t-->0){
+			
+			String str = scn.nextInt();
 
-		
+			int pos = scn.nextInt();
+
+			
+
 		}
 
 	}
@@ -83,3 +88,6 @@ public class Main{
 		for(i=l;i<=r;i++)a[i]=t[i];
 }
 }
+
+
+
