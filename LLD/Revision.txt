@@ -1,0 +1,27 @@
+momento
+mediator -- user will use mediator 
+template -- define all in template only changes are abstract methods
+iterator -- next hasnext iterator interface then concreteIterator implementation then addIterator in class to call the concrete iterator
+visitor -- all finctions with overloading has visit method implemetns an interfce, inside an actual class has an accept method hwich visits
+strategy -- rember rider thing algorithm interface, a lot of algorithms inplements, then in actual have a private algorithm from there via dependency injection use algo 
+observer -- youtube channel with emailObserver and smsObservers, could subscribe and unsubscribe
+command -- command interface, has concrete class implementation _for each command with receiver as private member inside the command class, we may have a remote  
+state -- controlled via orderContext, with orderState intrface _for each orderState, nextState, cancelState.
+chain of responsability -- nextState, _if i could handel i will otherwise i will say nextState.handler
+
+singelton
+builder-- large attribute nunmebr, we create a _static builder initializer, .set attributes and then .build 
+prototype -- have interface with a copy method, gonna implement _for the prototypes bjext, in _registery gonna store these, when asked _for copy of these we are gonna _reutrn lcone  
+factory -- you have to give objects based on the type of input
+abstract factory -- you have to give objects which may be clubbed otgether only based on the type of input so _for region india the clubbing could be paytm/bhim with gst and not vat 
+
+adapter-- have a adapter _for _3rd party API with a concrete object inside each adapter
+fascade-- client has to _do a lot of object creation, therefore hide it before a fascade
+flyweight-- tree with treeFlyweight which has color, tecture ect init when we _do give a constructir has another registry stores Flyweigth object/ creates of none available
+proxy-- expensive resource, we create a proxy which has a private object of expensive resoucce, before access we _do caching etc
+composite-- product and productBundle implement an interface item which has methods to calcaulate _for them and in client we could only call .calculate
+decorator-- all decorator and base inplement a interface pizza then inside decorators {could have a seperate abstractcalss decorator so remove common code} we have only a constructor with baseClass as parameter 
+bridge-- quality as interface with all concrete qualities then abstract class with pvt attribute quality, then scalablity easy  
+
+
+
